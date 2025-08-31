@@ -37,7 +37,7 @@ Password: <input type=\"password\" name=\"password\" required><br>
 
 
 ?>
-<br><a href="http://localhost/railway/index.htm">Go to Home Page!!!</a>
+<br><a href="http://localhost/railway/index.html">Go to Home Page!!!</a>
 </div>
 </body>
 </html>

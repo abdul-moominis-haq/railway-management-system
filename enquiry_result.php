@@ -53,6 +53,6 @@ echo " <a href=\"http://localhost/railway/enquiry.php\">More Enquiry</a> <br>";
 $conn->close(); 
 ?>
 
-<br><a href="http://localhost/railway/index.htm">Go to Home Page!!!</a>
+<br><a href="http://localhost/railway/index.html">Go to Home Page!!!</a>
 </body>
 </html>

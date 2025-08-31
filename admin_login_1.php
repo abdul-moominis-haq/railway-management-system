@@ -14,7 +14,7 @@ echo " <br><a href=\"http://localhost/railway/booked.php\"> View all booked tick
 echo " <br><a href=\"http://localhost/railway/cancelled.php\"> View all cancelled tickets </a><br> ";
 
 ?>
-<br><a href="http://localhost/railway/index.htm">Go to Home Page!!! </a> You'll be Logged Out!!!
+<br><a href="http://localhost/railway/index.html">Go to Home Page!!! </a> You'll be Logged Out!!!
 </div>
 </body>
 </html>
